@@ -1,0 +1,23 @@
+{
+  "name": "moralume-testnet-auto",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated testnet runner for Moralume (GIWA Sepolia / Ammora V4 SDK)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js auto",
+    "auto": "node src/index.js auto",
+    "status": "node src/index.js status",
+    "create": "node src/index.js create",
+    "trade": "node src/index.js trade",
+    "swap-pool": "node src/index.js swap-pool",
+    "wrap": "node src/index.js wrap",
+    "unwrap": "node src/index.js unwrap",
+    "distribute": "node src/index.js distribute"
+  },
+  "dependencies": {
+    "@ammora-protocol/sdk": "0.3.9",
+    "dotenv": "^17.2.3",
+    "viem": "^2.45.1"
+  }
+}
